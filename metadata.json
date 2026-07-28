@@ -1,0 +1,6 @@
+{
+  "name": "Catálogo de Productos Químicos",
+  "description": "Catálogo completo de productos químicos de laboratorio e industriales con precios, referencias, hojas de especificación técnica, pictogramas de seguridad SGA y cotizador interactivo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
